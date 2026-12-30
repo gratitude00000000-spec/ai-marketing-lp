@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import { GA4 } from '@/analytics/GA4';
 import { ScrollFx } from '@/components/ScrollFx';
+import { StickyLine } from '@/components/StickyLine';
 import { SITE } from '@/lib/site';
 
 const FONT_HREF =
@@ -66,6 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         {children}
+        <StickyLine />
         <ScrollFx />
       </body>
     </html>

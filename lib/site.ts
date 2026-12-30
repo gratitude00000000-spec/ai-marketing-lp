@@ -25,6 +25,7 @@ export const CONTACT = {
     line: '沖縄県那覇市牧志2-18-4 パレットマキシ2-C',
   },
   lineUrl: 'https://lin.ee/oJUbunU',
+  lineFloatUrl: 'https://lin.ee/vheG508',
   lineOaMessage: 'https://line.me/R/oaMessage/@681dddkj/?',
 } as const;
 
